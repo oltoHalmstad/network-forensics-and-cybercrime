@@ -60,6 +60,10 @@ Three appendices are meant for looking things up. Appendix D links questions to 
 
 **Licence and citation.** The text and figures may be shared and adapted under the licence [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Program code, also where it is printed in the book, is under the MIT licence. Quotations, standards and trademarks belong to their owners. Cite the book as: Torstensson, O. (2027). *Network forensics and cybercrime* (2nd expanded ed.). Zenodo. https://doi.org/10.5281/zenodo.25867341
 
+**Funding.** This material was developed with support from the project AI-Driven Cybersecurity: Opportunities and Challenges, 00285/2025.
+
+**Use of AI tools.** ChatGPT, Claude and Gemini (several versions, including GPT-6.3 Astra, Claude Opus 5.6 and Gemini Helium) were used to help create illustrations, find references and build the simulator used in the practical work. The author reviewed all materials and takes full responsibility for the content.
+
 ### One habit for every chapter
 
 Before you read an explanation, write four lines about the case:

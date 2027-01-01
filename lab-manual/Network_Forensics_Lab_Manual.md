@@ -46,6 +46,8 @@ You can do almost everything at your own desk with the practice files. They are 
 
 **Licence and citation.** The text may be shared and adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and so may the practice data. The program code is under the MIT licence. Cite as: Torstensson, O. (2027). *Network forensics lab manual*. In *Network forensics and cybercrime* (2nd expanded ed.). Zenodo. https://doi.org/10.5281/zenodo.25867341
 
+**Use of AI tools.** ChatGPT, Claude and Gemini (several versions, including GPT-6.3 Astra, Claude Opus 5.6 and Gemini Helium) were used to help create illustrations, find references and build the simulator used in the practical work. The author reviewed all materials and takes full responsibility for the content.
+
 **Experiment records.** The folder `experiments` holds the raw records behind Chapters 6 and 10 of the book. Look at them *after* Labs 6.1 to 6.3 and 10.1, since they contain results that you are meant to find yourself.
 
 ### The labs
