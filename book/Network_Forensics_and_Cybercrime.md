@@ -62,7 +62,7 @@ Three appendices are meant for looking things up. Appendix D links questions to 
 
 **Funding.** This material was developed with support from the project AI-Driven Cybersecurity: Opportunities and Challenges, 00285/2025.
 
-**Use of AI tools.** ChatGPT, Claude and Gemini (several versions, including GPT-6.3 Astra, Claude Opus 5.6 and Gemini Helium) were used to help create illustrations, find references and build the simulator used in the practical work. The author reviewed all materials and takes full responsibility for the content.
+**Use of AI tools.** ChatGPT, Claude and Gemini (several versions, including GPT-6.3 Astra, Claude Opus 5.6 and Gemini Helium) were used to help draft and revise text, create illustrations, find references and build the simulator used in the practical work. The author reviewed all materials and takes full responsibility for the content.
 
 ### One habit for every chapter
 

@@ -29,9 +29,13 @@ Start with [the book](book/Network_Forensics_and_Cybercrime.pdf) or [the lab man
 - The Snort rules and the parts marked *With equipment* have not been tested by running them.
 - The legal sections describe the law on 1 January 2027. They are teaching material and not legal advice.
 
+## Funding
+
+This material was developed with support from the project AI-Driven Cybersecurity: Opportunities and Challenges, 00285/2025.
+
 ## Use of AI tools
 
-ChatGPT, Claude and Gemini (several versions, including GPT-6.3 Astra, Claude Opus 5.6 and Gemini Helium) were used to help create illustrations, find references and build the simulator used in the practical work. The author reviewed all materials and takes full responsibility for the content.
+ChatGPT, Claude and Gemini (several versions, including GPT-6.3 Astra, Claude Opus 5.6 and Gemini Helium) were used to help draft and revise text, create illustrations, find references and build the simulator used in the practical work. The author reviewed all materials and takes full responsibility for the content.
 
 ## Licence
 
