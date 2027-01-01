@@ -1,0 +1,8 @@
+utc,event,account,process,detail
+2026-11-03T09:20:00Z,login,h.sund,,interactive
+2026-11-03T10:02:11Z,process_start,h.sund,sync_helper.exe,"parent explorer.exe, path C:\Users\h.sund\AppData\Local\sync"
+2026-11-03T10:02:14Z,network,h.sund,sync_helper.exe,203.0.113.180:443
+2026-11-03T10:33:00Z,usb_insert,h.sund,,serial COURSE-0042
+2026-11-03T10:34:10Z,file_copy,h.sund,explorer.exe,ledger.xlsx to E:\
+2026-11-03T10:36:45Z,file_read,h.sund,sync_helper.exe,ledger.xlsx
+2026-11-03T10:41:40Z,screen_lock,h.sund,,

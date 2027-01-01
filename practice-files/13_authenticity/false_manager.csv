@@ -1,0 +1,8 @@
+local_time,channel,event
+09:02,Chat,"Message from 'the finance director': an urgent, confidential purchase"
+09:10,Email,Invitation to a video call from director@company-group.example (the company uses company.example)
+09:30,Video call,"Three participants. The director speaks with camera on, answers no direct questions"
+09:41,Chat,"Account number and amount: SEK 1,900,000"
+09:52,Bank portal,New payee added by e.lund
+09:55,Bank portal,Payment approved by e.lund. The second approver is on leave; the system accepted a delegate
+11:20,Phone,The real director calls about another matter and knows nothing

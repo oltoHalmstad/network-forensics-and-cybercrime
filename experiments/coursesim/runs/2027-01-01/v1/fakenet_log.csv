@@ -1,0 +1,14 @@
+utc,service,client_port,request
+2027-01-01T13:15:33.906+00:00,dns,56964,update.course.example
+2027-01-01T13:15:33.906+00:00,http,35952,GET /check?n=01 HTTP/1.1 | Host: update.course.example; User-Agent: CourseSim/2.0
+2027-01-01T13:15:44.431+00:00,http,40364,GET /check?n=02 HTTP/1.1 | Host: update.course.example; User-Agent: CourseSim/2.0
+2027-01-01T13:15:54.976+00:00,http,40624,GET /check?n=03 HTTP/1.1 | Host: update.course.example; User-Agent: CourseSim/2.0
+2027-01-01T13:16:04.618+00:00,http,44070,GET /check?n=04 HTTP/1.1 | Host: update.course.example; User-Agent: CourseSim/2.0
+2027-01-01T13:16:15.046+00:00,http,39382,GET /check?n=05 HTTP/1.1 | Host: update.course.example; User-Agent: CourseSim/2.0
+2027-01-01T13:16:24.869+00:00,http,48016,GET /check?n=06 HTTP/1.1 | Host: update.course.example; User-Agent: CourseSim/2.0
+2027-01-01T13:16:35.183+00:00,http,32888,GET /check?n=07 HTTP/1.1 | Host: update.course.example; User-Agent: CourseSim/2.0
+2027-01-01T13:16:45.790+00:00,http,57158,GET /check?n=08 HTTP/1.1 | Host: update.course.example; User-Agent: CourseSim/2.0
+2027-01-01T13:16:54.834+00:00,http,50802,GET /check?n=09 HTTP/1.1 | Host: update.course.example; User-Agent: CourseSim/2.0
+2027-01-01T13:17:05.191+00:00,http,44986,GET /check?n=10 HTTP/1.1 | Host: update.course.example; User-Agent: CourseSim/2.0
+2027-01-01T13:17:15.383+00:00,http,55742,GET /check?n=11 HTTP/1.1 | Host: update.course.example; User-Agent: CourseSim/2.0
+2027-01-01T13:17:25.277+00:00,http,40584,GET /check?n=12 HTTP/1.1 | Host: update.course.example; User-Agent: CourseSim/2.0

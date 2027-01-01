@@ -1,0 +1,115 @@
+0x55819f8bf318 r--p /root/v3/meas/v1/coursesim_v1 /lib64/ld-linux-x86-64.so.2
+0x55819f8bf639 r--p /root/v3/meas/v1/coursesim_v1 setsockopt
+0x55819f8bf644 r--p /root/v3/meas/v1/coursesim_v1 __stack_chk_fail
+0x55819f8bf65a r--p /root/v3/meas/v1/coursesim_v1 system
+0x55819f8bf661 r--p /root/v3/meas/v1/coursesim_v1 socket
+0x55819f8bf668 r--p /root/v3/meas/v1/coursesim_v1 strlen
+0x55819f8bf674 r--p /root/v3/meas/v1/coursesim_v1 usleep
+0x55819f8bf67b r--p /root/v3/meas/v1/coursesim_v1 __memcpy_chk
+0x55819f8bf698 r--p /root/v3/meas/v1/coursesim_v1 malloc
+0x55819f8bf69f r--p /root/v3/meas/v1/coursesim_v1 __libc_start_main
+0x55819f8bf6b1 r--p /root/v3/meas/v1/coursesim_v1 sendto
+0x55819f8bf6be r--p /root/v3/meas/v1/coursesim_v1 __cxa_finalize
+0x55819f8bf6cd r--p /root/v3/meas/v1/coursesim_v1 strchr
+0x55819f8bf6da r--p /root/v3/meas/v1/coursesim_v1 connect
+0x55819f8bf6e2 r--p /root/v3/meas/v1/coursesim_v1 __snprintf_chk
+0x55819f8bf6f7 r--p /root/v3/meas/v1/coursesim_v1 libc.so.6
+0x55819f8bf701 r--p /root/v3/meas/v1/coursesim_v1 GLIBC_2.4
+0x55819f8bf70b r--p /root/v3/meas/v1/coursesim_v1 GLIBC_2.34
+0x55819f8bf716 r--p /root/v3/meas/v1/coursesim_v1 GLIBC_2.2.5
+0x55819f8bf722 r--p /root/v3/meas/v1/coursesim_v1 GLIBC_2.3.4
+0x55819f8bf72e r--p /root/v3/meas/v1/coursesim_v1 _ITM_deregisterTMCloneTable
+0x55819f8bf74a r--p /root/v3/meas/v1/coursesim_v1 __gmon_start__
+0x55819f8bf759 r--p /root/v3/meas/v1/coursesim_v1 _ITM_registerTMCloneTable
+0x55819f8c039f r-xp /root/v3/meas/v1/coursesim_v1 ]A\A]A^
+0x55819f8c0446 r-xp /root/v3/meas/v1/coursesim_v1 ]A\A]A^
+0x55819f8c054f r-xp /root/v3/meas/v1/coursesim_v1 AVAUATI
+0x55819f8c06cf r-xp /root/v3/meas/v1/coursesim_v1 []A\A]A^A_
+0x55819f8c087d r-xp /root/v3/meas/v1/coursesim_v1 []A\A]A^A_
+0x55819f8c1004 r--p /root/v3/meas/v1/coursesim_v1 sim_out/%s
+0x55819f8c100f r--p /root/v3/meas/v1/coursesim_v1 sim_out
+0x55819f8c1017 r--p /root/v3/meas/v1/coursesim_v1 stage.txt
+0x55819f8c1021 r--p /root/v3/meas/v1/coursesim_v1 autostart.entry
+0x55819f8c1031 r--p /root/v3/meas/v1/coursesim_v1 restore_files.txt
+0x55819f8c1043 r--p /root/v3/meas/v1/coursesim_v1 done.txt
+0x55819f8c1050 r--p /root/v3/meas/v1/coursesim_v1 GET %s?n=%02d HTTP/1.1
+0x55819f8c1068 r--p /root/v3/meas/v1/coursesim_v1 Host: %s
+0x55819f8c1072 r--p /root/v3/meas/v1/coursesim_v1 User-Agent: %s
+0x55819f8c1082 r--p /root/v3/meas/v1/coursesim_v1 Connection: close
+0x55819f8c10c0 r--p /root/v3/meas/v1/coursesim_v1 finished after twelve requests
+0x55819f8c10e0 r--p /root/v3/meas/v1/coursesim_v1 CourseSim/2.0
+0x55819f8c10ee r--p /root/v3/meas/v1/coursesim_v1 /check
+0x55819f8c1100 r--p /root/v3/meas/v1/coursesim_v1 update.course.example
+0x55819f8c1120 r--p /root/v3/meas/v1/coursesim_v1 This is a course exercise. No file has been encrypted.
+0x55819f8c1160 r--p /root/v3/meas/v1/coursesim_v1 id -un > sim_out/account.txt
+0x55819f8c1180 r--p /root/v3/meas/v1/coursesim_v1 Run=C:\Temp\stage\coursesim.exe (text only, nothing is registered)
+0x55819f8c11e0 r--p /root/v3/meas/v1/coursesim_v1 update_check_v2 stage one, harmless course file
+0x55819f8c2004 r--p /root/v3/meas/v1/coursesim_v1 sim_out/%s
+0x55819f8c200f r--p /root/v3/meas/v1/coursesim_v1 sim_out
+0x55819f8c2017 r--p /root/v3/meas/v1/coursesim_v1 stage.txt
+0x55819f8c2021 r--p /root/v3/meas/v1/coursesim_v1 autostart.entry
+0x55819f8c2031 r--p /root/v3/meas/v1/coursesim_v1 restore_files.txt
+0x55819f8c2043 r--p /root/v3/meas/v1/coursesim_v1 done.txt
+0x55819f8c2050 r--p /root/v3/meas/v1/coursesim_v1 GET %s?n=%02d HTTP/1.1
+0x55819f8c2068 r--p /root/v3/meas/v1/coursesim_v1 Host: %s
+0x55819f8c2072 r--p /root/v3/meas/v1/coursesim_v1 User-Agent: %s
+0x55819f8c2082 r--p /root/v3/meas/v1/coursesim_v1 Connection: close
+0x55819f8c20c0 r--p /root/v3/meas/v1/coursesim_v1 finished after twelve requests
+0x55819f8c20e0 r--p /root/v3/meas/v1/coursesim_v1 CourseSim/2.0
+0x55819f8c20ee r--p /root/v3/meas/v1/coursesim_v1 /check
+0x55819f8c2100 r--p /root/v3/meas/v1/coursesim_v1 update.course.example
+0x55819f8c2120 r--p /root/v3/meas/v1/coursesim_v1 This is a course exercise. No file has been encrypted.
+0x55819f8c2160 r--p /root/v3/meas/v1/coursesim_v1 id -un > sim_out/account.txt
+0x55819f8c2180 r--p /root/v3/meas/v1/coursesim_v1 Run=C:\Temp\stage\coursesim.exe (text only, nothing is registered)
+0x55819f8c21e0 r--p /root/v3/meas/v1/coursesim_v1 update_check_v2 stage one, harmless course file
+0x5581c8ac42a0 rw-p [heap]                   update_check_v2 stage one, harmless course file
+0x5581c8ac42e0 rw-p [heap]                   Run=C:\Temp\stage\coursesim.exe (text only, nothing is registered)
+0x5581c8ac4330 rw-p [heap]                   id -un > sim_out/account.txt
+0x5581c8ac4360 rw-p [heap]                   This is a course exercise. No file has been encrypted.
+0x5581c8ac43a0 rw-p [heap]                   update.course.example
+0x5581c8ac43c0 rw-p [heap]                   /check
+0x5581c8ac43e0 rw-p [heap]                   CourseSim/2.0
+0x5581c8ac4400 rw-p [heap]                   finished after twelve requests
+0x7f24de9fc140 rw-p (anonymous)              /lib/x86_64-linux-gnu/libc.so.6
+0x7f24de9fc638 rw-p (anonymous)              libc.so.6
+0x7f24de9fc650 rw-p (anonymous)              /lib/x86_64-linux-gnu
+0x7f24de9fc666 rw-p (anonymous)              libc.so.6
+0x7f24dea04321 r-xp [vdso]                   __vdso_gettimeofday
+0x7f24dea04335 r-xp [vdso]                   __vdso_time
+0x7f24dea04341 r-xp [vdso]                   __vdso_clock_gettime
+0x7f24dea04356 r-xp [vdso]                   __vdso_clock_getres
+0x7f24dea0436a r-xp [vdso]                   __vdso_getcpu
+0x7f24dea04378 r-xp [vdso]                   __vdso_getrandom
+0x7f24dea04389 r-xp [vdso]                   linux-vdso.so.1
+0x7f24dea04399 r-xp [vdso]                   LINUX_2.6
+0x7f24dea043a3 r-xp [vdso]                   /nix/store/pl3k048ymnhqbwz28q33awd57cq6966g-fckernel-6.18.44-pgo2-fc-v5796/lib
+0x7f24dea04590 r-xp [vdso]                   expand 32-byte kH
+0x7f24dea045e4 r-xp [vdso]                   6.1.102-1.182.amzn2023.x86_64
+0x7f24dea04e28 r-xp [vdso]                   H(D;3u
+0x7f24dea05612 r-xp [vdso]                   GCC: (GNU) 16.2.0
+0x7f24dea05625 r-xp [vdso]                   .shstrtab
+0x7f24dea0562f r-xp [vdso]                   .gnu.hash
+0x7f24dea05639 r-xp [vdso]                   .dynsym
+0x7f24dea05641 r-xp [vdso]                   .dynstr
+0x7f24dea05649 r-xp [vdso]                   .gnu.version
+0x7f24dea05656 r-xp [vdso]                   .gnu.version_d
+0x7f24dea05665 r-xp [vdso]                   .dynamic
+0x7f24dea0566e r-xp [vdso]                   .rodata
+0x7f24dea0567c r-xp [vdso]                   .eh_frame_hdr
+0x7f24dea0568a r-xp [vdso]                   .eh_frame
+0x7f24dea0569a r-xp [vdso]                   .altinstructions
+0x7f24dea056ab r-xp [vdso]                   .altinstr_replacement
+0x7f24dea056c1 r-xp [vdso]                   .comment
+0x7ffe875a4a00 rw-p [stack]                  HTTP/1.1 200 OK
+0x7ffe875a4a11 rw-p [stack]                  Content-Length: 4
+0x7ffe875a4a24 rw-p [stack]                  Connection: close
+0x7ffe875a4a39 rw-p [stack]                  waitgent: CourseSim/2.0
+0x7ffe875a4a52 rw-p [stack]                  Connection: close
+0x7ffe875a4add rw-p [stack]                  update
+0x7ffe875a4ae4 rw-p [stack]                  course
+0x7ffe875a4aeb rw-p [stack]                  example
+0x7ffe875a4f48 rw-p [stack]                  Qx86_64
+0x7ffe875a5e71 rw-p [stack]                  ./coursesim_v1
+0x7ffe875a5e80 rw-p [stack]                  PATH=/root/.claude/rm-guard/0cfe979b87c9e8e8872df572a3c9bfc7/refuse:/root/.claude/rm-guard/76fadf60e65bf17f375142b515e224c6:/nix/var/nix/profiles/default/bin:/root/.local/bin:/root/.cargo/bin:/usr/local/go/bin:/opt/node22/bin:/opt/maven/bin:/opt/gradle/bin:/opt/rbenv/bin:/root/.bun/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+0x7ffe875a5fdc rw-p [stack]                  LANG=C.UTF-8
+0x7ffe875a5fe9 rw-p [stack]                  ./coursesim_v1

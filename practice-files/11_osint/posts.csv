@@ -1,0 +1,5 @@
+post,account,posted_utc,text,refers_to
+P1,harbour_watch,2026-06-21T14:20:00Z,Flooding at the harbour square right now,
+P2,citynews_fan,2026-06-21T14:41:00Z,"Harbour square under water, see picture",P1
+P3,real_updates,2026-06-21T15:02:00Z,"BREAKING: harbour flood, two sources confirm",P1 and P2
+P4,sailor_88,2026-06-21T14:35:00Z,"Standing at the harbour square, dry ground, ferry running as usual",

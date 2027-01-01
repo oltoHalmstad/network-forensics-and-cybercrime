@@ -1,0 +1,4 @@
+10.0.4.22   print server, contacts the supplier's update service 198.51.100.10
+10.0.4.37   reception computer
+10.0.4.44   design workstation, no approved cloud storage
+10.0.4.51   student computer

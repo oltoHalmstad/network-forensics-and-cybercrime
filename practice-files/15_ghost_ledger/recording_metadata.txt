@@ -1,0 +1,10 @@
+File             voice_call.m4a (not supplied; the lab uses this record)
+Length           00:00:47
+Codec            AAC, 16 kHz, mono
+Created          2026-11-03T10:25:10Z by the desk's phone system export
+Call ID          DESK-7714
+Call start       10:02:41 (support desk clock)
+Caller number    withheld
+Transcript       'Hello, this is Henrik Sund. My phone is broken and I need to change my recovery number today, please.'
+Detector A 2.1   score 0.91 synthetic (tested by the supplier on studio sound, no figures for telephone sound)
+Detector B 1.4   score 0.38 synthetic

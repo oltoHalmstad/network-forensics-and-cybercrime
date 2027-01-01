@@ -1,0 +1,6 @@
+run,contacts,elapsed_s,mean_s,sample_sd_s,cv,files_created,files
+2026-12-30/v1,12,111.370997,10.1246,0.4798,0.0474,5,sim_out/stage.txt sim_out/autostart.entry sim_out/account.txt sim_out/restore_files.txt sim_out/done.txt
+2026-12-30/v2,12,111.370884,10.1246,0.4799,0.0474,5,sim_out/stage.txt sim_out/autostart.entry sim_out/account.txt sim_out/restore_files.txt sim_out/done.txt
+2026-12-30/v3_language_sv,12,111.369450,10.1245,0.4797,0.0474,5,sim_out/stage.txt sim_out/autostart.entry sim_out/account.txt sim_out/restore_files.txt sim_out/done.txt
+2026-12-30/v3_quiet,0,,,,,0,
+2027-01-01/v1,12,111.370589,10.1246,0.4798,0.0474,5,sim_out/stage.txt sim_out/autostart.entry sim_out/account.txt sim_out/restore_files.txt sim_out/done.txt

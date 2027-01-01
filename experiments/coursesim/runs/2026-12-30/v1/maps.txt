@@ -1,0 +1,24 @@
+55819f8bf000-55819f8c0000 r--p 00000000 fe:00 623932                     /root/v3/meas/v1/coursesim_v1
+55819f8c0000-55819f8c1000 r-xp 00001000 fe:00 623932                     /root/v3/meas/v1/coursesim_v1
+55819f8c1000-55819f8c2000 r--p 00002000 fe:00 623932                     /root/v3/meas/v1/coursesim_v1
+55819f8c2000-55819f8c3000 r--p 00002000 fe:00 623932                     /root/v3/meas/v1/coursesim_v1
+55819f8c3000-55819f8c4000 rw-p 00003000 fe:00 623932                     /root/v3/meas/v1/coursesim_v1
+5581c8ac4000-5581c8ae5000 rw-p 00000000 00:00 0                          [heap]
+7f24de600000-7f24de628000 r--p 00000000 fe:00 44                         /usr/lib/x86_64-linux-gnu/libc.so.6
+7f24de628000-7f24de7b0000 r-xp 00028000 fe:00 44                         /usr/lib/x86_64-linux-gnu/libc.so.6
+7f24de7b0000-7f24de7ff000 r--p 001b0000 fe:00 44                         /usr/lib/x86_64-linux-gnu/libc.so.6
+7f24de7ff000-7f24de803000 r--p 001fe000 fe:00 44                         /usr/lib/x86_64-linux-gnu/libc.so.6
+7f24de803000-7f24de805000 rw-p 00202000 fe:00 44                         /usr/lib/x86_64-linux-gnu/libc.so.6
+7f24de805000-7f24de812000 rw-p 00000000 00:00 0 
+7f24de9ec000-7f24de9ef000 rw-p 00000000 00:00 0 
+7f24de9fc000-7f24de9fe000 rw-p 00000000 00:00 0 
+7f24de9fe000-7f24dea02000 r--p 00000000 00:00 0                          [vvar]
+7f24dea02000-7f24dea04000 r--p 00000000 00:00 0                          [vvar_vclock]
+7f24dea04000-7f24dea06000 r-xp 00000000 00:00 0                          [vdso]
+7f24dea06000-7f24dea07000 r--p 00000000 fe:00 42                         /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f24dea07000-7f24dea32000 r-xp 00001000 fe:00 42                         /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f24dea32000-7f24dea3c000 r--p 0002c000 fe:00 42                         /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f24dea3c000-7f24dea3e000 r--p 00036000 fe:00 42                         /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f24dea3e000-7f24dea40000 rw-p 00038000 fe:00 42                         /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7ffe87585000-7ffe875a6000 rw-p 00000000 00:00 0                          [stack]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]

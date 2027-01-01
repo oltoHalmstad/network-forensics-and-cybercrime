@@ -1,0 +1,7 @@
+File name        flood_square.png
+Format           PNG, 900 x 520
+Created (UTC)    2026-06-21T14:12:09Z (file system time on the download computer)
+GPS              not present
+Camera           not present
+Software         course drawing tool
+Note             PNG files from messaging services normally carry no camera data.

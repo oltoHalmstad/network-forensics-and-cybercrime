@@ -1,0 +1,5 @@
+Offset of each router clock from UTC, measured on 12 October 2026 (positive means fast)
+R1  0.0 s
+R2 +2.4 s
+R3 -1.1 s
+R4 +0.3 s

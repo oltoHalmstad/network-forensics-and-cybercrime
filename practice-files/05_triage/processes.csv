@@ -1,0 +1,5 @@
+utc,pc,image,parent,account,sha256
+2026-10-12T13:07:05Z,PC-02,parcel_view.exe,explorer.exe,bo,ae1b0305c399490abb9906224348844eb0b5d998d92d5b9cfd578d5ab6edda0c
+2026-10-12T13:07:08Z,PC-02,powershell.exe,parcel_view.exe,bo,not recorded
+2026-10-12T13:11:40Z,PC-03,winword.exe,explorer.exe,carl,not recorded
+2026-10-12T13:15:30Z,PC-05,excel.exe,explorer.exe,emil,not recorded

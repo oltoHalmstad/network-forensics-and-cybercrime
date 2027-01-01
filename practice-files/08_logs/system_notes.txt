@@ -1,0 +1,6 @@
+Collected 14 October 2026.
+vpn.log: the gateway writes Swedish local time (UTC+2 on this date). Clock checked against UTC: correct within 1 s.
+web_access.log: UTC, written in each line. Clock correct within 1 s.
+fileserver_syslog.log: classic syslog without year. The server uses UTC. On 14 October its clock was 95 s slow.
+The web log is kept for 7 days, the VPN log for 30 days.
+The address range 10.0.8.0/24 belongs to VPN users.

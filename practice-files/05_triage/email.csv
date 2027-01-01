@@ -1,0 +1,6 @@
+utc,recipient_pc,sender,subject,attachment
+2026-10-12T13:00:00Z,PC-01,service@parcel-info.example,Your parcel,parcel_view.zip
+2026-10-12T13:00:00Z,PC-02,service@parcel-info.example,Your parcel,parcel_view.zip
+2026-10-12T13:00:00Z,PC-03,service@parcel-info.example,Your parcel,parcel_view.zip
+2026-10-12T13:00:00Z,PC-04,service@parcel-info.example,Your parcel,parcel_view.zip
+2026-10-12T13:00:00Z,PC-05,service@parcel-info.example,Your parcel,parcel_view.zip

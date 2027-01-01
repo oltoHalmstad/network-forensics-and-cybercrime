@@ -1,0 +1,7 @@
+pc,process_log,network_log,note
+PC-01,on,on,
+PC-02,on,on,
+PC-03,on,on,
+PC-04,off,on,monitoring service stopped since 1 October
+PC-05,on,on,mail client loads remote images
+PC-06,on,on,backup server

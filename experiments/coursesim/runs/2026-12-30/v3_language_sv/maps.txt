@@ -1,0 +1,24 @@
+5555647f7000-555564818000 rw-p 00000000 00:00 0                          [heap]
+7efeb2e00000-7efeb2e28000 r--p 00000000 fe:00 44                         /usr/lib/x86_64-linux-gnu/libc.so.6
+7efeb2e28000-7efeb2fb0000 r-xp 00028000 fe:00 44                         /usr/lib/x86_64-linux-gnu/libc.so.6
+7efeb2fb0000-7efeb2fff000 r--p 001b0000 fe:00 44                         /usr/lib/x86_64-linux-gnu/libc.so.6
+7efeb2fff000-7efeb3003000 r--p 001fe000 fe:00 44                         /usr/lib/x86_64-linux-gnu/libc.so.6
+7efeb3003000-7efeb3005000 rw-p 00202000 fe:00 44                         /usr/lib/x86_64-linux-gnu/libc.so.6
+7efeb3005000-7efeb3012000 rw-p 00000000 00:00 0 
+7efeb304a000-7efeb304d000 rw-p 00000000 00:00 0 
+7efeb305a000-7efeb305c000 rw-p 00000000 00:00 0 
+7efeb305c000-7efeb305d000 r--p 00000000 fe:00 42                         /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7efeb305d000-7efeb3088000 r-xp 00001000 fe:00 42                         /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7efeb3088000-7efeb3092000 r--p 0002c000 fe:00 42                         /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7efeb3092000-7efeb3094000 r--p 00036000 fe:00 42                         /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7efeb3094000-7efeb3096000 rw-p 00038000 fe:00 42                         /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7efeb3097000-7efeb309b000 r--p 00000000 00:00 0                          [vvar]
+7efeb309b000-7efeb309d000 r--p 00000000 00:00 0                          [vvar_vclock]
+7efeb309d000-7efeb309f000 r-xp 00000000 00:00 0                          [vdso]
+7efeb309f000-7efeb30a0000 r--p 00000000 00:00 0 
+7efeb30a0000-7efeb30a1000 r-xp 00000000 00:00 0 
+7efeb30a1000-7efeb30a3000 r--p 00000000 00:00 0 
+7efeb30a3000-7efeb30a4000 rw-p 00000000 00:00 0 
+7efeb30a5000-7efeb30a6000 r--p 00000000 fe:00 623923                     /root/v3/meas/v3a/coursesim_v3
+7ffc93811000-7ffc93832000 rw-p 00000000 00:00 0                          [stack]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]

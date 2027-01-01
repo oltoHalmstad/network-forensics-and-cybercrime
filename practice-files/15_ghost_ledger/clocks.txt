@@ -1,0 +1,4 @@
+Support desk clock: 90 seconds fast (checked against UTC on 3 November 2026).
+Identity service: records whole minutes and rounds down. Clock agrees with UTC.
+Gateway and router: agree with UTC within 0.1 s.
+Endpoint: agrees with UTC within 1 s.

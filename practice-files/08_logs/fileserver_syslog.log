@@ -1,0 +1,5 @@
+Oct 12 19:28:25 files01 CRON[600]: (root) CMD (/usr/local/bin/rotate)
+Oct 12 20:09:55 files01 sshd[771]: Accepted password for svc_backup from 10.0.8.200 port 50233
+Oct 12 20:10:36 files01 sudo: svc_backup : COMMAND=/usr/bin/zip -r /srv/www/backup/customers.zip /srv/data/customers
+Oct 12 20:13:30 files01 sudo: svc_backup : COMMAND=/usr/bin/rm /srv/www/backup/customers.zip
+Oct 12 20:13:46 files01 sshd[771]: session closed for user svc_backup

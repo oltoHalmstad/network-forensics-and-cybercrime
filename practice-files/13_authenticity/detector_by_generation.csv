@@ -1,0 +1,901 @@
+group,truth,score
+GAN era,fake,0.894
+GAN era,fake,0.771
+GAN era,fake,0.79
+GAN era,fake,0.798
+GAN era,fake,0.733
+GAN era,fake,0.513
+GAN era,fake,0.613
+GAN era,fake,0.682
+GAN era,fake,0.733
+GAN era,fake,0.504
+GAN era,fake,0.767
+GAN era,fake,0.719
+GAN era,fake,0.784
+GAN era,fake,0.824
+GAN era,fake,0.942
+GAN era,fake,0.749
+GAN era,fake,0.739
+GAN era,fake,0.816
+GAN era,fake,0.783
+GAN era,fake,0.642
+GAN era,fake,0.694
+GAN era,fake,0.916
+GAN era,fake,0.72
+GAN era,fake,0.648
+GAN era,fake,0.888
+GAN era,fake,0.76
+GAN era,fake,0.948
+GAN era,fake,0.948
+GAN era,fake,0.882
+GAN era,fake,0.798
+GAN era,fake,0.676
+GAN era,fake,0.867
+GAN era,fake,0.75
+GAN era,fake,0.975
+GAN era,fake,0.871
+GAN era,fake,0.701
+GAN era,fake,0.85
+GAN era,fake,0.742
+GAN era,fake,0.813
+GAN era,fake,0.953
+GAN era,fake,0.738
+GAN era,fake,0.853
+GAN era,fake,0.825
+GAN era,fake,0.788
+GAN era,fake,0.698
+GAN era,fake,0.82
+GAN era,fake,0.847
+GAN era,fake,0.854
+GAN era,fake,0.884
+GAN era,fake,0.962
+GAN era,fake,0.672
+GAN era,fake,0.902
+GAN era,fake,0.816
+GAN era,fake,0.933
+GAN era,fake,0.729
+GAN era,fake,0.773
+GAN era,fake,0.594
+GAN era,fake,0.893
+GAN era,fake,0.534
+GAN era,fake,0.911
+GAN era,fake,0.996
+GAN era,fake,0.73
+GAN era,fake,0.535
+GAN era,fake,0.887
+GAN era,fake,0.521
+GAN era,fake,0.931
+GAN era,fake,0.916
+GAN era,fake,0.723
+GAN era,fake,0.631
+GAN era,fake,0.478
+GAN era,fake,0.918
+GAN era,fake,0.963
+GAN era,fake,0.788
+GAN era,fake,0.866
+GAN era,fake,0.876
+GAN era,fake,0.887
+GAN era,fake,0.592
+GAN era,fake,0.93
+GAN era,fake,0.651
+GAN era,fake,0.706
+GAN era,fake,0.586
+GAN era,fake,0.867
+GAN era,fake,0.881
+GAN era,fake,0.653
+GAN era,fake,0.78
+GAN era,fake,0.588
+GAN era,fake,0.809
+GAN era,fake,0.906
+GAN era,fake,0.794
+GAN era,fake,0.71
+GAN era,fake,0.813
+GAN era,fake,0.905
+GAN era,fake,0.918
+GAN era,fake,0.83
+GAN era,fake,0.685
+GAN era,fake,0.748
+GAN era,fake,0.832
+GAN era,fake,0.881
+GAN era,fake,0.581
+GAN era,fake,0.981
+GAN era,fake,0.602
+GAN era,fake,0.546
+GAN era,fake,0.54
+GAN era,fake,0.98
+GAN era,fake,0.686
+GAN era,fake,0.864
+GAN era,fake,0.904
+GAN era,fake,0.653
+GAN era,fake,0.849
+GAN era,fake,0.699
+GAN era,fake,0.913
+GAN era,fake,0.328
+GAN era,fake,0.658
+GAN era,fake,0.837
+GAN era,fake,0.977
+GAN era,fake,0.777
+GAN era,fake,0.983
+GAN era,fake,0.648
+GAN era,fake,0.837
+GAN era,fake,0.827
+GAN era,fake,0.8
+GAN era,fake,0.882
+GAN era,fake,0.712
+GAN era,fake,0.306
+GAN era,fake,0.613
+GAN era,fake,0.952
+GAN era,fake,0.848
+GAN era,fake,0.665
+GAN era,fake,0.8
+GAN era,fake,0.609
+GAN era,fake,0.88
+GAN era,fake,0.896
+GAN era,fake,0.894
+GAN era,fake,0.884
+GAN era,fake,0.694
+GAN era,fake,0.922
+GAN era,fake,0.71
+GAN era,fake,0.532
+GAN era,fake,0.828
+GAN era,fake,0.935
+GAN era,fake,0.904
+GAN era,fake,0.857
+GAN era,fake,0.807
+GAN era,fake,0.936
+GAN era,fake,0.778
+GAN era,fake,0.779
+GAN era,fake,0.917
+GAN era,fake,0.952
+GAN era,fake,0.928
+GAN era,fake,0.585
+Diffusion,fake,0.612
+Diffusion,fake,0.234
+Diffusion,fake,0.456
+Diffusion,fake,0.295
+Diffusion,fake,0.674
+Diffusion,fake,0.2
+Diffusion,fake,0.462
+Diffusion,fake,0.57
+Diffusion,fake,0.488
+Diffusion,fake,0.739
+Diffusion,fake,0.356
+Diffusion,fake,0.486
+Diffusion,fake,0.629
+Diffusion,fake,0.697
+Diffusion,fake,0.844
+Diffusion,fake,0.329
+Diffusion,fake,0.373
+Diffusion,fake,0.666
+Diffusion,fake,0.342
+Diffusion,fake,0.433
+Diffusion,fake,0.224
+Diffusion,fake,0.735
+Diffusion,fake,0.356
+Diffusion,fake,0.544
+Diffusion,fake,0.521
+Diffusion,fake,0.549
+Diffusion,fake,0.606
+Diffusion,fake,0.263
+Diffusion,fake,0.644
+Diffusion,fake,0.349
+Diffusion,fake,0.225
+Diffusion,fake,0.336
+Diffusion,fake,0.301
+Diffusion,fake,0.344
+Diffusion,fake,0.136
+Diffusion,fake,0.394
+Diffusion,fake,0.777
+Diffusion,fake,0.542
+Diffusion,fake,0.735
+Diffusion,fake,0.731
+Diffusion,fake,0.496
+Diffusion,fake,0.445
+Diffusion,fake,0.397
+Diffusion,fake,0.523
+Diffusion,fake,0.81
+Diffusion,fake,0.506
+Diffusion,fake,0.716
+Diffusion,fake,0.61
+Diffusion,fake,0.531
+Diffusion,fake,0.488
+Diffusion,fake,0.677
+Diffusion,fake,0.361
+Diffusion,fake,0.784
+Diffusion,fake,0.663
+Diffusion,fake,0.192
+Diffusion,fake,0.4
+Diffusion,fake,0.916
+Diffusion,fake,0.624
+Diffusion,fake,0.739
+Diffusion,fake,0.309
+Diffusion,fake,0.221
+Diffusion,fake,0.51
+Diffusion,fake,0.556
+Diffusion,fake,0.798
+Diffusion,fake,0.642
+Diffusion,fake,0.427
+Diffusion,fake,0.502
+Diffusion,fake,0.739
+Diffusion,fake,0.517
+Diffusion,fake,0.588
+Diffusion,fake,0.312
+Diffusion,fake,0.913
+Diffusion,fake,0.883
+Diffusion,fake,0.837
+Diffusion,fake,0.798
+Diffusion,fake,0.283
+Diffusion,fake,0.767
+Diffusion,fake,0.764
+Diffusion,fake,0.67
+Diffusion,fake,0.664
+Diffusion,fake,0.471
+Diffusion,fake,0.24
+Diffusion,fake,0.717
+Diffusion,fake,0.269
+Diffusion,fake,0.762
+Diffusion,fake,0.869
+Diffusion,fake,0.426
+Diffusion,fake,0.744
+Diffusion,fake,0.631
+Diffusion,fake,0.166
+Diffusion,fake,0.383
+Diffusion,fake,0.703
+Diffusion,fake,0.915
+Diffusion,fake,0.29
+Diffusion,fake,0.568
+Diffusion,fake,0.219
+Diffusion,fake,0.89
+Diffusion,fake,0.617
+Diffusion,fake,0.692
+Diffusion,fake,0.77
+Diffusion,fake,0.184
+Diffusion,fake,0.422
+Diffusion,fake,0.079
+Diffusion,fake,0.819
+Diffusion,fake,0.456
+Diffusion,fake,0.729
+Diffusion,fake,0.691
+Diffusion,fake,0.684
+Diffusion,fake,0.661
+Diffusion,fake,0.67
+Diffusion,fake,0.845
+Diffusion,fake,0.473
+Diffusion,fake,0.46
+Diffusion,fake,0.832
+Diffusion,fake,0.68
+Diffusion,fake,0.171
+Diffusion,fake,0.382
+Diffusion,fake,0.464
+Diffusion,fake,0.493
+Diffusion,fake,0.628
+Diffusion,fake,0.557
+Diffusion,fake,0.533
+Diffusion,fake,0.716
+Diffusion,fake,0.733
+Diffusion,fake,0.596
+Diffusion,fake,0.497
+Diffusion,fake,0.569
+Diffusion,fake,0.338
+Diffusion,fake,0.706
+Diffusion,fake,0.736
+Diffusion,fake,0.352
+Diffusion,fake,0.235
+Diffusion,fake,0.745
+Diffusion,fake,0.452
+Diffusion,fake,0.537
+Diffusion,fake,0.207
+Diffusion,fake,0.252
+Diffusion,fake,0.783
+Diffusion,fake,0.611
+Diffusion,fake,0.067
+Diffusion,fake,0.457
+Diffusion,fake,0.53
+Diffusion,fake,0.52
+Diffusion,fake,0.27
+Diffusion,fake,0.472
+Diffusion,fake,0.367
+Diffusion,fake,0.717
+Diffusion,fake,0.67
+Diffusion,fake,0.61
+Diffusion,fake,0.723
+"Diffusion, compressed",fake,0.612
+"Diffusion, compressed",fake,0.159
+"Diffusion, compressed",fake,0.458
+"Diffusion, compressed",fake,0.31
+"Diffusion, compressed",fake,0.679
+"Diffusion, compressed",fake,0.304
+"Diffusion, compressed",fake,0.671
+"Diffusion, compressed",fake,0.478
+"Diffusion, compressed",fake,0.57
+"Diffusion, compressed",fake,0.356
+"Diffusion, compressed",fake,0.186
+"Diffusion, compressed",fake,0.807
+"Diffusion, compressed",fake,0.62
+"Diffusion, compressed",fake,0.626
+"Diffusion, compressed",fake,0.061
+"Diffusion, compressed",fake,0.194
+"Diffusion, compressed",fake,0.11
+"Diffusion, compressed",fake,0.296
+"Diffusion, compressed",fake,0.256
+"Diffusion, compressed",fake,0.427
+"Diffusion, compressed",fake,0.733
+"Diffusion, compressed",fake,0.503
+"Diffusion, compressed",fake,0.52
+"Diffusion, compressed",fake,0.704
+"Diffusion, compressed",fake,0.745
+"Diffusion, compressed",fake,0.681
+"Diffusion, compressed",fake,0.13
+"Diffusion, compressed",fake,0.701
+"Diffusion, compressed",fake,0.887
+"Diffusion, compressed",fake,0.238
+"Diffusion, compressed",fake,0.747
+"Diffusion, compressed",fake,0.386
+"Diffusion, compressed",fake,0.259
+"Diffusion, compressed",fake,0.378
+"Diffusion, compressed",fake,0.419
+"Diffusion, compressed",fake,0.336
+"Diffusion, compressed",fake,0.587
+"Diffusion, compressed",fake,0.037
+"Diffusion, compressed",fake,0.185
+"Diffusion, compressed",fake,0.597
+"Diffusion, compressed",fake,0.285
+"Diffusion, compressed",fake,0.322
+"Diffusion, compressed",fake,0.176
+"Diffusion, compressed",fake,0.341
+"Diffusion, compressed",fake,0.502
+"Diffusion, compressed",fake,0.358
+"Diffusion, compressed",fake,0.527
+"Diffusion, compressed",fake,0.024
+"Diffusion, compressed",fake,0.708
+"Diffusion, compressed",fake,0.308
+"Diffusion, compressed",fake,0.274
+"Diffusion, compressed",fake,0.412
+"Diffusion, compressed",fake,0.815
+"Diffusion, compressed",fake,0.65
+"Diffusion, compressed",fake,0.227
+"Diffusion, compressed",fake,0.243
+"Diffusion, compressed",fake,0.492
+"Diffusion, compressed",fake,0.628
+"Diffusion, compressed",fake,0.373
+"Diffusion, compressed",fake,0.541
+"Diffusion, compressed",fake,0.657
+"Diffusion, compressed",fake,0.277
+"Diffusion, compressed",fake,0.622
+"Diffusion, compressed",fake,0.313
+"Diffusion, compressed",fake,0.379
+"Diffusion, compressed",fake,0.441
+"Diffusion, compressed",fake,0.514
+"Diffusion, compressed",fake,0.444
+"Diffusion, compressed",fake,0.316
+"Diffusion, compressed",fake,0.775
+"Diffusion, compressed",fake,0.313
+"Diffusion, compressed",fake,0.479
+"Diffusion, compressed",fake,0.454
+"Diffusion, compressed",fake,0.091
+"Diffusion, compressed",fake,0.805
+"Diffusion, compressed",fake,0.159
+"Diffusion, compressed",fake,0.499
+"Diffusion, compressed",fake,0.163
+"Diffusion, compressed",fake,0.335
+"Diffusion, compressed",fake,0.291
+"Diffusion, compressed",fake,0.702
+"Diffusion, compressed",fake,0.117
+"Diffusion, compressed",fake,0.476
+"Diffusion, compressed",fake,0.421
+"Diffusion, compressed",fake,0.651
+"Diffusion, compressed",fake,0.38
+"Diffusion, compressed",fake,0.367
+"Diffusion, compressed",fake,0.286
+"Diffusion, compressed",fake,0.321
+"Diffusion, compressed",fake,0.408
+"Diffusion, compressed",fake,0.338
+"Diffusion, compressed",fake,0.758
+"Diffusion, compressed",fake,0.105
+"Diffusion, compressed",fake,0.125
+"Diffusion, compressed",fake,0.22
+"Diffusion, compressed",fake,0.143
+"Diffusion, compressed",fake,0.389
+"Diffusion, compressed",fake,0.505
+"Diffusion, compressed",fake,0.518
+"Diffusion, compressed",fake,0.546
+"Diffusion, compressed",fake,0.473
+"Diffusion, compressed",fake,0.592
+"Diffusion, compressed",fake,0.198
+"Diffusion, compressed",fake,0.201
+"Diffusion, compressed",fake,0.316
+"Diffusion, compressed",fake,0.55
+"Diffusion, compressed",fake,0.386
+"Diffusion, compressed",fake,0.376
+"Diffusion, compressed",fake,0.172
+"Diffusion, compressed",fake,0.404
+"Diffusion, compressed",fake,0.599
+"Diffusion, compressed",fake,0.075
+"Diffusion, compressed",fake,0.153
+"Diffusion, compressed",fake,0.097
+"Diffusion, compressed",fake,0.51
+"Diffusion, compressed",fake,0.64
+"Diffusion, compressed",fake,0.245
+"Diffusion, compressed",fake,0.189
+"Diffusion, compressed",fake,0.336
+"Diffusion, compressed",fake,0.336
+"Diffusion, compressed",fake,0.305
+"Diffusion, compressed",fake,0.321
+"Diffusion, compressed",fake,0.358
+"Diffusion, compressed",fake,0.577
+"Diffusion, compressed",fake,0.259
+"Diffusion, compressed",fake,0.135
+"Diffusion, compressed",fake,0.149
+"Diffusion, compressed",fake,0.361
+"Diffusion, compressed",fake,0.687
+"Diffusion, compressed",fake,0.303
+"Diffusion, compressed",fake,0.684
+"Diffusion, compressed",fake,0.573
+"Diffusion, compressed",fake,0.588
+"Diffusion, compressed",fake,0.25
+"Diffusion, compressed",fake,0.859
+"Diffusion, compressed",fake,0.446
+"Diffusion, compressed",fake,0.888
+"Diffusion, compressed",fake,0.227
+"Diffusion, compressed",fake,0.195
+"Diffusion, compressed",fake,0.402
+"Diffusion, compressed",fake,0.451
+"Diffusion, compressed",fake,0.343
+"Diffusion, compressed",fake,0.364
+"Diffusion, compressed",fake,0.821
+"Diffusion, compressed",fake,0.622
+"Diffusion, compressed",fake,0.513
+"Diffusion, compressed",fake,0.602
+"Diffusion, compressed",fake,0.235
+"Diffusion, compressed",fake,0.61
+"Diffusion, compressed",fake,0.56
+Real,real,0.532
+Real,real,0.447
+Real,real,0.16
+Real,real,0.142
+Real,real,0.279
+Real,real,0.144
+Real,real,0.47
+Real,real,0.254
+Real,real,0.053
+Real,real,0.378
+Real,real,0.245
+Real,real,0.427
+Real,real,0.097
+Real,real,0.18
+Real,real,0.114
+Real,real,0.565
+Real,real,0.274
+Real,real,0.292
+Real,real,0.417
+Real,real,0.052
+Real,real,0.112
+Real,real,0.397
+Real,real,0.189
+Real,real,0.162
+Real,real,0.029
+Real,real,0.196
+Real,real,0.084
+Real,real,0.298
+Real,real,0.265
+Real,real,0.148
+Real,real,0.037
+Real,real,0.171
+Real,real,0.247
+Real,real,0.122
+Real,real,0.339
+Real,real,0.195
+Real,real,0.213
+Real,real,0.251
+Real,real,0.41
+Real,real,0.241
+Real,real,0.027
+Real,real,0.303
+Real,real,0.301
+Real,real,0.118
+Real,real,0.108
+Real,real,0.4
+Real,real,0.086
+Real,real,0.155
+Real,real,0.059
+Real,real,0.198
+Real,real,0.307
+Real,real,0.024
+Real,real,0.248
+Real,real,0.157
+Real,real,0.214
+Real,real,0.126
+Real,real,0.279
+Real,real,0.292
+Real,real,0.019
+Real,real,0.213
+Real,real,0.383
+Real,real,0.207
+Real,real,0.171
+Real,real,0.059
+Real,real,0.207
+Real,real,0.392
+Real,real,0.432
+Real,real,0.227
+Real,real,0.518
+Real,real,0.098
+Real,real,0.199
+Real,real,0.222
+Real,real,0.438
+Real,real,0.153
+Real,real,0.086
+Real,real,0.211
+Real,real,0.431
+Real,real,0.042
+Real,real,0.187
+Real,real,0.374
+Real,real,0.257
+Real,real,0.071
+Real,real,0.175
+Real,real,0.09
+Real,real,0.34
+Real,real,0.085
+Real,real,0.264
+Real,real,0.169
+Real,real,0.203
+Real,real,0.165
+Real,real,0.197
+Real,real,0.326
+Real,real,0.247
+Real,real,0.427
+Real,real,0.467
+Real,real,0.243
+Real,real,0.24
+Real,real,0.443
+Real,real,0.156
+Real,real,0.125
+Real,real,0.071
+Real,real,0.373
+Real,real,0.575
+Real,real,0.202
+Real,real,0.338
+Real,real,0.372
+Real,real,0.258
+Real,real,0.205
+Real,real,0.237
+Real,real,0.143
+Real,real,0.269
+Real,real,0.349
+Real,real,0.438
+Real,real,0.203
+Real,real,0.309
+Real,real,0.111
+Real,real,0.363
+Real,real,0.249
+Real,real,0.103
+Real,real,0.236
+Real,real,0.547
+Real,real,0.145
+Real,real,0.267
+Real,real,0.285
+Real,real,0.336
+Real,real,0.101
+Real,real,0.106
+Real,real,0.047
+Real,real,0.091
+Real,real,0.11
+Real,real,0.291
+Real,real,0.26
+Real,real,0.169
+Real,real,0.174
+Real,real,0.238
+Real,real,0.636
+Real,real,0.224
+Real,real,0.096
+Real,real,0.065
+Real,real,0.111
+Real,real,0.488
+Real,real,0.252
+Real,real,0.306
+Real,real,0.176
+Real,real,0.29
+Real,real,0.134
+Real,real,0.273
+Real,real,0.114
+Real,real,0.09
+Real,real,0.465
+Real,real,0.365
+Real,real,0.25
+Real,real,0.032
+Real,real,0.483
+Real,real,0.322
+Real,real,0.36
+Real,real,0.077
+Real,real,0.242
+Real,real,0.187
+Real,real,0.333
+Real,real,0.44
+Real,real,0.427
+Real,real,0.313
+Real,real,0.165
+Real,real,0.124
+Real,real,0.141
+Real,real,0.272
+Real,real,0.192
+Real,real,0.523
+Real,real,0.139
+Real,real,0.103
+Real,real,0.538
+Real,real,0.172
+Real,real,0.506
+Real,real,0.16
+Real,real,0.307
+Real,real,0.077
+Real,real,0.267
+Real,real,0.187
+Real,real,0.119
+Real,real,0.263
+Real,real,0.301
+Real,real,0.232
+Real,real,0.109
+Real,real,0.007
+Real,real,0.221
+Real,real,0.062
+Real,real,0.269
+Real,real,0.291
+Real,real,0.286
+Real,real,0.382
+Real,real,0.12
+Real,real,0.388
+Real,real,0.219
+Real,real,0.545
+Real,real,0.177
+Real,real,0.351
+Real,real,0.133
+Real,real,0.279
+Real,real,0.193
+Real,real,0.366
+Real,real,0.327
+Real,real,0.093
+Real,real,0.22
+Real,real,0.175
+Real,real,0.231
+Real,real,0.184
+Real,real,0.267
+Real,real,0.154
+Real,real,0.418
+Real,real,0.193
+Real,real,0.017
+Real,real,0.264
+Real,real,0.238
+Real,real,0.219
+Real,real,0.267
+Real,real,0.086
+Real,real,0.197
+Real,real,0.287
+Real,real,0.586
+Real,real,0.072
+Real,real,0.334
+Real,real,0.097
+Real,real,0.374
+Real,real,0.266
+Real,real,0.094
+Real,real,0.194
+Real,real,0.17
+Real,real,0.314
+Real,real,0.252
+Real,real,0.183
+Real,real,0.277
+Real,real,0.044
+Real,real,0.558
+Real,real,0.201
+Real,real,0.434
+Real,real,0.407
+Real,real,0.57
+Real,real,0.056
+Real,real,0.19
+Real,real,0.223
+Real,real,0.098
+Real,real,0.548
+Real,real,0.174
+Real,real,0.411
+Real,real,0.158
+Real,real,0.237
+Real,real,0.227
+Real,real,0.124
+Real,real,0.46
+Real,real,0.426
+Real,real,0.575
+Real,real,0.01
+Real,real,0.472
+Real,real,0.296
+Real,real,0.332
+Real,real,0.076
+Real,real,0.79
+Real,real,0.232
+Real,real,0.261
+Real,real,0.117
+Real,real,0.142
+Real,real,0.338
+Real,real,0.316
+Real,real,0.11
+Real,real,0.158
+Real,real,0.434
+Real,real,0.178
+Real,real,0.279
+Real,real,0.22
+Real,real,0.064
+Real,real,0.45
+Real,real,0.153
+Real,real,0.21
+Real,real,0.44
+Real,real,0.258
+Real,real,0.124
+Real,real,0.148
+Real,real,0.086
+Real,real,0.27
+Real,real,0.189
+Real,real,0.073
+Real,real,0.215
+Real,real,0.041
+Real,real,0.134
+Real,real,0.253
+Real,real,0.24
+Real,real,0.122
+Real,real,0.153
+Real,real,0.182
+Real,real,0.426
+Real,real,0.136
+Real,real,0.092
+Real,real,0.354
+Real,real,0.07
+Real,real,0.327
+Real,real,0.076
+Real,real,0.334
+Real,real,0.547
+Real,real,0.151
+"Real, compressed",real,0.404
+"Real, compressed",real,0.429
+"Real, compressed",real,0.557
+"Real, compressed",real,0.637
+"Real, compressed",real,0.303
+"Real, compressed",real,0.618
+"Real, compressed",real,0.637
+"Real, compressed",real,0.597
+"Real, compressed",real,0.576
+"Real, compressed",real,0.21
+"Real, compressed",real,0.273
+"Real, compressed",real,0.252
+"Real, compressed",real,0.206
+"Real, compressed",real,0.596
+"Real, compressed",real,0.537
+"Real, compressed",real,0.465
+"Real, compressed",real,0.224
+"Real, compressed",real,0.244
+"Real, compressed",real,0.17
+"Real, compressed",real,0.173
+"Real, compressed",real,0.296
+"Real, compressed",real,0.269
+"Real, compressed",real,0.222
+"Real, compressed",real,0.204
+"Real, compressed",real,0.422
+"Real, compressed",real,0.645
+"Real, compressed",real,0.414
+"Real, compressed",real,0.53
+"Real, compressed",real,0.465
+"Real, compressed",real,0.276
+"Real, compressed",real,0.084
+"Real, compressed",real,0.338
+"Real, compressed",real,0.343
+"Real, compressed",real,0.536
+"Real, compressed",real,0.268
+"Real, compressed",real,0.271
+"Real, compressed",real,0.287
+"Real, compressed",real,0.075
+"Real, compressed",real,0.339
+"Real, compressed",real,0.564
+"Real, compressed",real,0.515
+"Real, compressed",real,0.508
+"Real, compressed",real,0.432
+"Real, compressed",real,0.373
+"Real, compressed",real,0.083
+"Real, compressed",real,0.373
+"Real, compressed",real,0.505
+"Real, compressed",real,0.089
+"Real, compressed",real,0.487
+"Real, compressed",real,0.413
+"Real, compressed",real,0.227
+"Real, compressed",real,0.735
+"Real, compressed",real,0.305
+"Real, compressed",real,0.492
+"Real, compressed",real,0.194
+"Real, compressed",real,0.697
+"Real, compressed",real,0.384
+"Real, compressed",real,0.456
+"Real, compressed",real,0.073
+"Real, compressed",real,0.621
+"Real, compressed",real,0.162
+"Real, compressed",real,0.578
+"Real, compressed",real,0.468
+"Real, compressed",real,0.139
+"Real, compressed",real,0.378
+"Real, compressed",real,0.331
+"Real, compressed",real,0.547
+"Real, compressed",real,0.497
+"Real, compressed",real,0.779
+"Real, compressed",real,0.326
+"Real, compressed",real,0.442
+"Real, compressed",real,0.653
+"Real, compressed",real,0.558
+"Real, compressed",real,0.576
+"Real, compressed",real,0.492
+"Real, compressed",real,0.216
+"Real, compressed",real,0.336
+"Real, compressed",real,0.175
+"Real, compressed",real,0.337
+"Real, compressed",real,0.404
+"Real, compressed",real,0.171
+"Real, compressed",real,0.529
+"Real, compressed",real,0.444
+"Real, compressed",real,0.286
+"Real, compressed",real,0.282
+"Real, compressed",real,0.567
+"Real, compressed",real,0.202
+"Real, compressed",real,0.493
+"Real, compressed",real,0.557
+"Real, compressed",real,0.667
+"Real, compressed",real,0.436
+"Real, compressed",real,0.286
+"Real, compressed",real,0.221
+"Real, compressed",real,0.235
+"Real, compressed",real,0.86
+"Real, compressed",real,0.342
+"Real, compressed",real,0.34
+"Real, compressed",real,0.446
+"Real, compressed",real,0.543
+"Real, compressed",real,0.408
+"Real, compressed",real,0.689
+"Real, compressed",real,0.454
+"Real, compressed",real,0.489
+"Real, compressed",real,0.444
+"Real, compressed",real,0.428
+"Real, compressed",real,0.22
+"Real, compressed",real,0.361
+"Real, compressed",real,0.248
+"Real, compressed",real,0.295
+"Real, compressed",real,0.459
+"Real, compressed",real,0.182
+"Real, compressed",real,0.48
+"Real, compressed",real,0.161
+"Real, compressed",real,0.096
+"Real, compressed",real,0.48
+"Real, compressed",real,0.291
+"Real, compressed",real,0.719
+"Real, compressed",real,0.219
+"Real, compressed",real,0.642
+"Real, compressed",real,0.58
+"Real, compressed",real,0.045
+"Real, compressed",real,0.504
+"Real, compressed",real,0.436
+"Real, compressed",real,0.717
+"Real, compressed",real,0.127
+"Real, compressed",real,0.41
+"Real, compressed",real,0.123
+"Real, compressed",real,0.269
+"Real, compressed",real,0.539
+"Real, compressed",real,0.414
+"Real, compressed",real,0.248
+"Real, compressed",real,0.673
+"Real, compressed",real,0.484
+"Real, compressed",real,0.794
+"Real, compressed",real,0.551
+"Real, compressed",real,0.356
+"Real, compressed",real,0.395
+"Real, compressed",real,0.389
+"Real, compressed",real,0.479
+"Real, compressed",real,0.568
+"Real, compressed",real,0.334
+"Real, compressed",real,0.354
+"Real, compressed",real,0.271
+"Real, compressed",real,0.503
+"Real, compressed",real,0.401
+"Real, compressed",real,0.479
+"Real, compressed",real,0.247
+"Real, compressed",real,0.42
+"Real, compressed",real,0.432
+"Real, compressed",real,0.203

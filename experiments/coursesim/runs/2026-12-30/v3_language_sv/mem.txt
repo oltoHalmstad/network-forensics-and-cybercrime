@@ -1,0 +1,132 @@
+0x5555647f72a0 rw-p [heap]                   update_check_v2 stage one, harmless course file
+0x5555647f72e0 rw-p [heap]                   Run=C:\Temp\stage\coursesim.exe (text only, nothing is registered)
+0x5555647f7330 rw-p [heap]                   id -un > sim_out/account.txt
+0x5555647f7360 rw-p [heap]                   This is a course exercise. No file has been encrypted.
+0x5555647f73a0 rw-p [heap]                   update.course.example
+0x5555647f73c0 rw-p [heap]                   /check
+0x5555647f73e0 rw-p [heap]                   CourseSim/2.0
+0x5555647f7400 rw-p [heap]                   finished after twelve requests
+0x7efeb305a140 rw-p (anonymous)              /lib/x86_64-linux-gnu/libc.so.6
+0x7efeb305a638 rw-p (anonymous)              libc.so.6
+0x7efeb305a650 rw-p (anonymous)              /lib/x86_64-linux-gnu
+0x7efeb305a666 rw-p (anonymous)              libc.so.6
+0x7efeb309d321 r-xp [vdso]                   __vdso_gettimeofday
+0x7efeb309d335 r-xp [vdso]                   __vdso_time
+0x7efeb309d341 r-xp [vdso]                   __vdso_clock_gettime
+0x7efeb309d356 r-xp [vdso]                   __vdso_clock_getres
+0x7efeb309d36a r-xp [vdso]                   __vdso_getcpu
+0x7efeb309d378 r-xp [vdso]                   __vdso_getrandom
+0x7efeb309d389 r-xp [vdso]                   linux-vdso.so.1
+0x7efeb309d399 r-xp [vdso]                   LINUX_2.6
+0x7efeb309d3a3 r-xp [vdso]                   /nix/store/pl3k048ymnhqbwz28q33awd57cq6966g-fckernel-6.18.44-pgo2-fc-v5796/lib
+0x7efeb309d590 r-xp [vdso]                   expand 32-byte kH
+0x7efeb309d5e4 r-xp [vdso]                   6.1.102-1.182.amzn2023.x86_64
+0x7efeb309de28 r-xp [vdso]                   H(D;3u
+0x7efeb309e612 r-xp [vdso]                   GCC: (GNU) 16.2.0
+0x7efeb309e625 r-xp [vdso]                   .shstrtab
+0x7efeb309e62f r-xp [vdso]                   .gnu.hash
+0x7efeb309e639 r-xp [vdso]                   .dynsym
+0x7efeb309e641 r-xp [vdso]                   .dynstr
+0x7efeb309e649 r-xp [vdso]                   .gnu.version
+0x7efeb309e656 r-xp [vdso]                   .gnu.version_d
+0x7efeb309e665 r-xp [vdso]                   .dynamic
+0x7efeb309e66e r-xp [vdso]                   .rodata
+0x7efeb309e67c r-xp [vdso]                   .eh_frame_hdr
+0x7efeb309e68a r-xp [vdso]                   .eh_frame
+0x7efeb309e69a r-xp [vdso]                   .altinstructions
+0x7efeb309e6ab r-xp [vdso]                   .altinstr_replacement
+0x7efeb309e6c1 r-xp [vdso]                   .comment
+0x7efeb309f318 r--p (anonymous)              /lib64/ld-linux-x86-64.so.2
+0x7efeb309f651 r--p (anonymous)              setsockopt
+0x7efeb309f65c r--p (anonymous)              __stack_chk_fail
+0x7efeb309f672 r--p (anonymous)              system
+0x7efeb309f679 r--p (anonymous)              socket
+0x7efeb309f680 r--p (anonymous)              strlen
+0x7efeb309f68c r--p (anonymous)              usleep
+0x7efeb309f693 r--p (anonymous)              __memcpy_chk
+0x7efeb309f6b0 r--p (anonymous)              malloc
+0x7efeb309f6b7 r--p (anonymous)              __libc_start_main
+0x7efeb309f6c9 r--p (anonymous)              sendto
+0x7efeb309f6d6 r--p (anonymous)              __cxa_finalize
+0x7efeb309f6e5 r--p (anonymous)              strchr
+0x7efeb309f6ec r--p (anonymous)              getenv
+0x7efeb309f6f9 r--p (anonymous)              connect
+0x7efeb309f701 r--p (anonymous)              __snprintf_chk
+0x7efeb309f716 r--p (anonymous)              libc.so.6
+0x7efeb309f720 r--p (anonymous)              GLIBC_2.4
+0x7efeb309f72a r--p (anonymous)              GLIBC_2.34
+0x7efeb309f735 r--p (anonymous)              GLIBC_2.3.4
+0x7efeb309f741 r--p (anonymous)              GLIBC_2.2.5
+0x7efeb309f74d r--p (anonymous)              _ITM_deregisterTMCloneTable
+0x7efeb309f769 r--p (anonymous)              __gmon_start__
+0x7efeb309f778 r--p (anonymous)              _ITM_registerTMCloneTable
+0x7efeb30a0389 r-xp (anonymous)              []A\A]A^
+0x7efeb30a058f r-xp (anonymous)              AVAUATI
+0x7efeb30a070f r-xp (anonymous)              []A\A]A^A_
+0x7efeb30a08bd r-xp (anonymous)              []A\A]A^A_
+0x7efeb30a1004 r--p (anonymous)              sim_out/%s
+0x7efeb30a1014 r--p (anonymous)              sim_out
+0x7efeb30a101c r--p (anonymous)              stage.txt
+0x7efeb30a1026 r--p (anonymous)              autostart.entry
+0x7efeb30a1036 r--p (anonymous)              restore_files.txt
+0x7efeb30a1048 r--p (anonymous)              done.txt
+0x7efeb30a1058 r--p (anonymous)              GET %s?n=%02d HTTP/1.1
+0x7efeb30a1070 r--p (anonymous)              Host: %s
+0x7efeb30a107a r--p (anonymous)              User-Agent: %s
+0x7efeb30a108a r--p (anonymous)              Connection: close
+0x7efeb30a10c0 r--p (anonymous)              <343)2?>z;<.?(z.-?6,?z(?+/?).)P
+0x7efeb30a10e7 r--p (anonymous)              37uhtju92?91
+0x7efeb30a1100 r--p (anonymous)              /*>;.?t95/()?t?";7*6?
+0x7efeb30a1121 r--p (anonymous)              23)z3)z;z95/()?z?"?(93)?tz
+0x7efeb30a113c r--p (anonymous)              5z<36?z2;)z8??4z?49(#*.?>tP
+0x7efeb30a1160 r--p (anonymous)              3>zw/4zdz)37
+0x7efeb30a116d r--p (anonymous)              5/.u;995/4.t.".
+0x7efeb30a1192 r--p (anonymous)              95/()?)37t?"?zr.?".z546#vz45.234=z3)z(?=3).?(?>sP
+0x7efeb30a11e0 r--p (anonymous)              /*>;.?
+0x7efeb30a11ed r--p (anonymous)              ,hz).;=?z54?vz2;(76?))z95/()?z<36?P
+0x7efeb30a51ba r--p /root/v3/meas/v3a/coursesim_v3 tdoP7 "
+0x7efeb30a51fc r--p /root/v3/meas/v3a/coursesim_v3 /lib64
+0x7efeb30a5206 r--p /root/v3/meas/v3a/coursesim_v3 nux-x86-
+0x7efeb30a52b9 r--p /root/v3/meas/v3a/coursesim_v3 t$ckopt
+0x7efeb30a530d r--p /root/v3/meas/v3a/coursesim_v3 (mall9#
+0x7efeb30a531b r--p /root/v3/meas/v3a/coursesim_v3 rt.[nwndto
+0x7efeb30a533c r--p /root/v3/meas/v3a/coursesim_v3 KEgo$Gc@=
+0x7efeb30a5366 r--p /root/v3/meas/v3a/coursesim_v3 LIBC_2.4
+0x7efeb30a5377 r--p /root/v3/meas/v3a/coursesim_v3 5KIk[w
+0x7efeb30a5858 r--p /root/v3/meas/v3a/coursesim_v3 []A\A]A^
+0x7efeb30a5a5e r--p /root/v3/meas/v3a/coursesim_v3 AVAUATI
+0x7efeb30a5bde r--p /root/v3/meas/v3a/coursesim_v3 []A\A]A^A_
+0x7efeb30a5d8c r--p /root/v3/meas/v3a/coursesim_v3 []A\A]A^A_
+0x7efeb30a5dc0 r--p /root/v3/meas/v3a/coursesim_v3 sim_out/%s
+0x7efeb30a5dd5 r--p /root/v3/meas/v3a/coursesim_v3 tage.tx
+0x7efeb30a5ddf r--p /root/v3/meas/v3a/coursesim_v3 ort.entrc
+0x7efeb30a5e00 r--p /root/v3/meas/v3a/coursesim_v3 GET O?n=%07
+0x7efeb30a5e0e r--p /root/v3/meas/v3a/coursesim_v3 2d HTTP/1.1
+0x7efeb30a5e26 r--p /root/v3/meas/v3a/coursesim_v3 er-Agen
+0x7efeb30a5e2e r--p /root/v3/meas/v3a/coursesim_v3 CABctiwk
+0x7efeb30a5e53 r--p /root/v3/meas/v3a/coursesim_v3 <343)2?>z;<.?(z.-?6,?
+0x7efeb30a5e6c r--p /root/v3/meas/v3a/coursesim_v3 z(?+/?).)P
+0x7efeb30a5e7e r--p /root/v3/meas/v3a/coursesim_v3 37uhtju9)9c
+0x7efeb30a5e8f r--p /root/v3/meas/v3a/coursesim_v3 /*>;8t9&t
+0x7efeb30a5e9c r--p /root/v3/meas/v3a/coursesim_v3 ?";7*6?
+0x7efeb30a5eae r--p /root/v3/meas/v3a/coursesim_v3 z"zf93+z
+0x7efeb30a5ed1 r--p /root/v3/meas/v3a/coursesim_v3 M>tP?3
+0x7efeb30a5ee4 r--p /root/v3/meas/v3a/coursesim_v3 A.u;9H4*.".}
+0x7efeb30a5f0a r--p /root/v3/meas/v3a/coursesim_v3 \rN(zm{
+0x7efeb30a5f13 r--p /root/v3/meas/v3a/coursesim_v3 546#vz45.
+0x7efeb30a5fbd r--p /root/v3/meas/v3a/coursesim_v3 9*3$"W\
+0x7ffc9382ff60 rw-p [stack]                  sim_v3
+0x7ffc938309e0 rw-p [stack]                  HTTP/1.1 200 OK
+0x7ffc938309f1 rw-p [stack]                  Content-Length: 4
+0x7ffc93830a04 rw-p [stack]                  Connection: close
+0x7ffc93830a19 rw-p [stack]                  waitgent: CourseSim/2.0
+0x7ffc93830a32 rw-p [stack]                  Connection: close
+0x7ffc93830abd rw-p [stack]                  update
+0x7ffc93830ac4 rw-p [stack]                  course
+0x7ffc93830acb rw-p [stack]                  example
+0x7ffc93830f1d rw-p [stack]                     =/root/v3/meas/v3a/coursesim_v3
+0x7ffc93830f59 rw-p [stack]                  x86_64
+0x7ffc93831e6d rw-p [stack]                  ./coursesim_v3
+0x7ffc93831e7c rw-p [stack]                  PATH=/root/.claude/rm-guard/0cfe979b87c9e8e8872df572a3c9bfc7/refuse:/root/.claude/rm-guard/76fadf60e65bf17f375142b515e224c6:/nix/var/nix/profiles/default/bin:/root/.local/bin:/root/.cargo/bin:/usr/local/go/bin:/opt/node22/bin:/opt/maven/bin:/opt/gradle/bin:/opt/rbenv/bin:/root/.bun/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+0x7ffc93831fd8 rw-p [stack]                  LANG=sv_SE.UTF-8
+0x7ffc93831fe9 rw-p [stack]                  ./coursesim_v3

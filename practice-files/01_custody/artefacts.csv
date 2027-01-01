@@ -1,0 +1,11 @@
+no,artefact,found_in
+1,Browser history database,Laptop
+2,DNS query for library.example,Capture
+3,Prefetch file,Laptop
+4,NAT translation line,Gateway
+5,Registry value under Run,Laptop
+6,TLS ClientHello,Capture
+7,NetFlow record,Router
+8,Thumbnail cache,Laptop
+9,DHCP lease,DHCP server
+10,USB device entry in the registry,Laptop

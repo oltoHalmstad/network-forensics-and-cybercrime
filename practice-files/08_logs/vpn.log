@@ -1,0 +1,46 @@
+2026-10-12 20:00:00 user=a.holm src=198.51.100.20 result=OK assigned=10.0.8.100
+2026-10-12 20:15:00 user=b.lind src=198.51.100.21 result=OK assigned=10.0.8.101
+2026-10-12 20:30:00 user=k.nilsson src=198.51.100.22 result=OK assigned=10.0.8.102
+2026-10-12 20:45:00 user=c.ek src=198.51.100.23 result=OK assigned=10.0.8.103
+2026-10-12 21:00:00 user=d.wall src=198.51.100.24 result=OK assigned=10.0.8.104
+2026-10-12 22:00:00 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:00:11 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:00:22 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:00:33 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:00:44 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:00:55 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:01:06 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:01:17 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:01:28 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:01:39 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:01:50 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:02:01 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:02:12 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:02:23 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:02:34 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:02:45 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:02:56 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:03:07 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:03:18 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:03:29 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:03:40 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:03:51 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:04:02 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:04:13 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:04:24 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:04:35 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:04:46 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:04:57 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:05:08 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:05:19 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:05:30 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:05:41 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:05:52 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:06:03 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:06:14 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:06:25 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:06:36 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:06:47 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:06:58 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:07:09 user=k.nilsson src=203.0.113.77 result=FAIL
+2026-10-12 22:07:32 user=k.nilsson src=203.0.113.77 result=OK assigned=10.0.8.200

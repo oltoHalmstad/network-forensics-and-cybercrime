@@ -1,0 +1,5 @@
+time_utc,from,to,purpose,sha256_checked
+2026-10-12 09:10,Patrol,A. Berg,Seizure,yes
+2026-10-12 11:45,A. Berg,Evidence room,Storage,yes
+2026-10-14 08:20,Evidence room,L. Holm,Copying,no
+2026-10-14 16:05,N. Dahl,Evidence room,Return,yes
