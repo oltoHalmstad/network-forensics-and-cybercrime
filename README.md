@@ -31,7 +31,7 @@ Start with [the book](book/Network_Forensics_and_Cybercrime.pdf) or [the lab man
 
 ## Funding
 
-This material was developed with support from the project AI-Driven Cybersecurity: Opportunities and Challenges, 00285/2025.
+This material was developed with support from the project AI-Driven Cybersecurity: Opportunities and Challenges, 00285/2025, funded by the Swedish Institute.
 
 ## Use of AI tools
 
